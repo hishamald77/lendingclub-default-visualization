@@ -29,8 +29,7 @@ These are associations in the data, not proof of cause.
 2. Outliers
 3. Analysis: target, single columns, statistical tests, correlation, hypotheses and charts
 
-Open [`lendingclub_eda.ipynb`](lendingclub_eda.ipynb) to see the full analysis with all outputs.
-
+Open [`data_visualization_lendingclub.ipynb`](data_visualization_lendingclub.ipynb) to see the full analysis with all outputs.
 ## How to run
 
 1. Download `accepted_2007_to_2018Q4.csv` from [Kaggle](https://www.kaggle.com/datasets/wordsforthewise/lending-club) and put it next to the notebook. The file is 1.68 GB, so it is not stored in this repository. The data dictionary, `LCDataDictionary.xlsx`, is included.
